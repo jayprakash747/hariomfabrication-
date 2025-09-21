@@ -1,0 +1,44 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-image: url("images/bg.jpg"); /* 👈 यहाँ background image */
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #fff; /* text सफेद ताकि clear दिखे */
+}
+
+header {
+  background: rgba(0, 0, 0, 0.7); 
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+}
+
+.main-nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+.main-nav a.active {
+  color: yellow;
+}
+
+main {
+  background: rgba(0, 0, 0, 0.5); /* text के पीछे हल्का box */
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+footer {
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
